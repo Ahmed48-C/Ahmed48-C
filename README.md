@@ -1,22 +1,16 @@
 ## About Me 👤
 
-Full-stack developer with 3+ years of experience in React, Next.js, and Django. Founder of LitFlip, a live SaaS platform. Skilled in building scalable apps, REST APIs, auth systems, and performance-focused UIs.
+Full-stack developer with 3+ years of experience in React, Next.js, and Django. Founder of LitFlip, a SaaS platform for reading and storing PDF/ePub books (since discontinued). Skilled in building scalable apps, REST APIs, auth systems, and performance-focused UIs.
 
 ## LitFlip
 
-LitFlip is a SaaS platform that lets users import their PDF books and read them in a realistic, immersive flip-book style interface. It aims to bring the joy of reading physical books into the digital age.
+LitFlip was a SaaS platform that let users import their PDF books and read them in a realistic, immersive flip-book style interface — bringing the joy of reading physical books into the digital age.
 
 - **Key Features**:
   - Realistic Book Interface: Import your PDFs and read them in a flip-book style that mimics real-life reading.
   - Audio Support: Sync MP3s or audio files to listen while you read, perfect for multitasking or enhancing immersion.
   - Reading Analytics: Track your progress, time spent, and reading habits to help you achieve your reading goals.
   - Personalized Experience: Customize your reading environment with backgrounds that match your mood and style.
-
-- **Try It Out**: [LitFlip Website](https://www.litflip.app/)
-
-<p align="center">
-  <img src="https://github.com/Ahmed48-C/Ahmed48-C/blob/main/logo-transparent.png?raw=true" width="200px" alt="LitFlip Logo"/>
-</p>
 
 ### 🌟 Featured Project: Accounting System
 
