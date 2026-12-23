@@ -1,49 +1,32 @@
-## About Me 👤
+# Hi, I'm Ahmed 👋
 
-Full-stack developer with 3+ years of experience in React, Next.js, and Django. Founder of LitFlip, a SaaS platform for reading and storing PDF/ePub books (since discontinued). Skilled in building scalable apps, REST APIs, auth systems, and performance-focused UIs.
+I'm the solo founder of **[Siap](https://usesiap.com)**, a job, quote and invoice app for Malaysian trade businesses: plumbers, electricians and aircond teams.
 
-## LitFlip
+## Siap
 
-LitFlip was a SaaS platform that let users import their PDF books and read them in a realistic, immersive flip-book style interface — bringing the joy of reading physical books into the digital age.
+Small trade teams often run their jobs through WhatsApp chats and write invoices days later. Siap keeps it all in one place:
 
-- **Key Features**:
-  - Realistic Book Interface: Import your PDFs and read them in a flip-book style that mimics real-life reading.
-  - Audio Support: Sync MP3s or audio files to listen while you read, perfect for multitasking or enhancing immersion.
-  - Reading Analytics: Track your progress, time spent, and reading habits to help you achieve your reading goals.
-  - Personalized Experience: Customize your reading environment with backgrounds that match your mood and style.
+- **Dispatch:** the owner assigns jobs from a web dashboard, and technicians see them on their phones.
+- **Works offline:** technicians can open jobs, take photos and collect signatures with no signal. Everything syncs later.
+- **Quote → job → invoice:** customers sign quotes online, and invoices are shared on WhatsApp.
 
-### 🌟 Featured Project: Accounting System
+"Siap" is Malay for "done" or "ready".
 
-#### Backend
+**[Visit usesiap.com →](https://usesiap.com)**
 
-<div align="center">
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" alt="JWT"/>
-</div>
+### Free tools, no signup
 
-🚀 A production-ready Django REST Framework backend for Accounting applications, featuring JWT authentication, Cloudinary integration, and comprehensive API documentation. Built with scalability and security in mind.
+- [Invoice generator](https://usesiap.com/tools/invoice-generator)
+- [Quotation generator](https://usesiap.com/tools/quotation-generator)
+- [Printable job sheet template](https://usesiap.com/tools/job-sheet-template)
 
-**Key Features:**
-- 🔐 Secure Authentication & Authorization
-- 🌐 RESTful API Architecture
-- ☁️ Cloud Storage Integration
-- 🛢️ PostgreSQL Database
+### Built with
 
-[View Backend →](https://github.com/Ahmed48-C/saas-system-backend)
+- **Web:** Next.js, React, TypeScript, Tailwind CSS
+- **Mobile:** React Native, Expo, PowerSync for offline sync
+- **Backend:** Supabase (Postgres, auth, storage, edge functions)
 
-#### Frontend
+## Earlier work
 
-<div align="center">
-  <img src="https://img.shields.io/badge/react-%23092E20.svg?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
-  <img src="https://img.shields.io/badge/Material--UI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white" alt="Material-UI"/>
-</div>
-
-A modern, enterprise-grade Accounting frontend application built with React and Material-UI. This project showcases:
-
-- 🎨 Modern UI/UX with Material-UI
-- 📊 Advanced data visualization with ApexCharts & Chart.js
-- 🔒 Secure authentication system
-- 📱 Fully responsive design
-
-[View Frontend →](https://github.com/Ahmed48-C/saas-system-frontend)
+- Accounting system: [Django REST backend](https://github.com/Ahmed48-C/saas-system-backend) and [React frontend](https://github.com/Ahmed48-C/saas-system-frontend)
+- LitFlip: a flip-book PDF reader (discontinued)
